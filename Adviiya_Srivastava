@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advitiya Srivastava - Resume</n  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.5;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 32px;
+      letter-spacing: 1px;
+    }
+    .contact {
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    .section {
+      margin-bottom: 30px;
+    }
+    .section-heading {
+      background-color: #000;
+      color: #fff;
+      padding: 8px 12px;
+      text-transform: uppercase;
+      font-size: 16px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    .divider {
+      height: 4px;
+      background-color: #000;
+      margin: 0;
+      border: none;
+    }
+    .content {
+      padding: 12px;
+    }
+    .content p, .content ul {
+      margin: 8px 0;
+    }
+    .content ul {
+      padding-left: 20px;
+    }
+    .job-title {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    .job-duration {
+      font-style: italic;
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>ADVITIYA SRIVASTAVA</h1>
+      <div class="contact">
+        📧 <a href="mailto:sri.advitiya@gmail.com">sri.advitiya@gmail.com</a> | 📞 +91-9051204322<br>
+        🔗 <a href="#">LinkedIn</a> | 💻 <a href="#">GitHub</a>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-heading">Profile</div>
+      <hr class="divider">
+      <div class="content">
+        <p>Backend Engineer specializing in Java and Spring Boot with strong expertise in event-driven architectures, distributed computing, and system design. Proficient in building high-throughput, resilient microservices using Spring-Kafka and developing real-time data pipelines with Java-based Spark Structured Streaming.</p>
+        <ul>
+          <li>Architected domain-driven microservices with Spring Boot and Apache Kafka, handling 100K+ messages/day in production.</li>
+          <li>Developed real-time Spark Structured Streaming pipelines for call collision and velocity-based fraud detection on CDR streams, achieving sub-second detection latency.</li>
+          <li>Expert in Spark RDD API for batch data transformations; optimized UDFs boosting throughput by 90%.</li>
+          <li>Designed HLD and LLD specs detailing component interactions, flows, and interface definitions.</li>
+          <li>Secured services using Spring Security (JWT/OAuth2) and custom Servlet Filters.</li>
+          <li>Built Angular (TypeScript) dashboards with Reactive Forms, RxJS, and NgRx for state management.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-heading">Technical Competencies</div>
+      <hr class="divider">
+      <div class="content">
+        <ul>
+          <li><strong>Java & Spring Boot:</strong> Spring Data JPA, Spring Security, Spring Actuator</li>
+          <li><strong>Messaging & Streaming:</strong> Apache Kafka (spring-kafka), Spark Structured Streaming (Java), Spark RDD API</li>
+          <li><strong>System Design & Architecture:</strong> Event-Driven Design, CQRS/SAGA, Domain-Driven Design, REST API, Factory & Builder Patterns, Distributed Tracing, HLD/LLD</li>
+          <li><strong>Frontend:</strong> Angular, TypeScript, Reactive Forms, RxJS, NgRx</li>
+          <li><strong>Containers & Kubernetes:</strong> Docker (multi-stage), basic kubectl workflows</li>
+          <li><strong>Concurrency & Performance:</strong> ExecutorService, ForkJoinPool, Non-Blocking I/O, GC tuning</li>
+          <li><strong>Data Structures & Algorithms:</strong> Expert in core data structures and performance-optimized algorithms</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-heading">Professional Experience</div>
+      <hr class="divider">
+      <div class="content">
+        <div class="job-title">Senior Software Engineer | Subex, Bengaluru</div>
+        <div class="job-duration">Jan 2024 – Present</div>
+        <ul>
+          <li>Developed Spring Boot microservices with Apache Kafka (Avro, DLQ), managing 100K+ messages/day</li>
+          <li>Built Java-based Spark Structured Streaming pipelines for real-time fraud detection</li>
+          <li>Led HLD/LLD designs for service modules and defined API contracts</li>
+          <li>Secured services with Spring Security (JWT/OAuth2), custom Servlet Filters</li>
+          <li>Built Angular dashboards for service metrics and event flow monitoring</li>
+          <li>Interim technical lead: managed dev tasks, code reviews, and mentored juniors</li>
+          <li>Implemented Step Builder Pattern for Spark DTOs ensuring valid states</li>
+        </ul>
+
+        <div class="job-title">Software Engineer | Subex, Bengaluru</div>
+        <div class="job-duration">Jun 2022 – Dec 2023</div>
+        <ul>
+          <li>Built generic Spring Data JPA Specification builder, reducing boilerplate by 80%</li>
+          <li>Developed Kafka event pipelines with retries and DLQ support</li>
+          <li>Designed batch ETL processes using Spark RDD API, integrated with Airflow</li>
+          <li>Contributed Angular modules: reusable components, reactive forms, visualizations</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-heading">Education & Certifications</div>
+      <hr class="divider">
+      <div class="content">
+        <p><strong>B.E., Information Technology</strong><br>IIEST Shibpur (NIT), 2022</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
